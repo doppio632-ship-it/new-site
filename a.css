@@ -1,0 +1,209 @@
+.menu{
+	text-align: center;
+	position: fixed;
+	background-color: silver;
+	width: 100%;
+	opacity: 0.7;
+	top: 0px;
+	left: 0px;
+}
+.menu a{
+	color: black;
+	text-decoration: none;
+	width: 100px;
+	display: inline-block;
+	padding: 10px;
+}
+.menu a:hover ,.header a:hover{
+	background-color: #ccc;
+}
+.header{
+	margin: 0px;
+	background-color: black;
+	color: white;
+	text-align: center;
+	padding: 200px 0px;
+	background-image: url(images/polygons.png);
+	background-repeat: no-repeat;
+	background-position: top center;
+	background-size: cover;
+	line-height: 50px;
+}
+.header a{
+	color: black;
+	text-decoration: none;
+	background-color: white;
+	border-radius: 10px;
+	padding: 10px;
+}
+#in img{
+	width: 400px;
+	float: right;
+}
+#in{
+	width: 75%;
+	margin: 0px auto;
+	padding: 40px 0px;
+	text-align: justify;
+}
+#in h1{
+	text-align:center;
+}
+#kom{
+	text-align: center;
+}
+.member {
+	width: 20%;
+	display: inline-block;
+	border: silver 2px solid;
+	padding: 10px;
+	margin: 10px 10px;
+    text-align: left;
+    box-shadow: 0px 2px 5px grey;
+    min-width: 250px;
+}
+.member img{
+	width: 100%;
+}
+.member a{
+	text-decoration: none;
+	border-radius: 5px;
+	border:#055b73 1px solid ;
+	background-color:#055b73 ;
+	color: white;
+	width: 100%;
+	display: inline-block;
+	text-align: center;
+	padding: 5px 0px;
+}
+.member a:hover{
+
+}
+.tarif li{
+	list-style-type: none;
+	border-bottom: silver 2px solid; 
+	padding: 16px 0px;
+}
+.tarif {
+	 display: inline-block;
+	 width: 30%;
+	 background-color: white;
+	 padding: 0px;
+	 vertical-align: middle;
+	 margin: 10px;
+	 min-width: 300px;
+}
+#prices{
+	text-align: center;
+	background-color: #616161;
+	padding: 50px 0px;
+}
+#prices h3,#prices p{
+	color: white;
+}
+#prices .price {
+	color: black;
+	font-size: 24px;
+	font-weight: bold;
+}
+#prices .period {
+	color: silver;
+}
+#prices a{
+	text-decoration: none;
+	background-color: black;
+	border-radius: 5px;
+	color: white;
+	padding: 10px;
+}
+#prices a:hover{
+	text-decoration: none;
+	background-color: white;
+	border-radius: 5px;
+	padding: 15px ;
+	color: black;
+	border-color: black;
+}
+.tarifname{
+	background-color: black;
+	color: white;
+}
+#prices .tarifnam{
+	background-color: #055b73;
+	color: white;
+	padding: 35px;
+}
+#prices span{
+	font-weight: bold;
+}
+.tarif li:last-child{
+	background-color: #f1f1f1;
+}
+#kontakt {
+	padding: 40px 0px;
+	background-color:silver ;
+	text-align: center;
+} 
+.address{
+background-image: url(images/address.png);
+}
+.phone{
+background-image: url(images/phone.png);
+}
+.email{
+background-image: url(images/mail.png);
+}
+.info{
+	background-repeat: no-repeat;
+	text-align: left;
+	margin-left: 5%;
+	padding-left: 30px;
+	background-size: 18px 18px;
+}
+input{
+	/*text-align: left;*/
+	padding: 5.5px;
+	display:block;
+	width: 90%;
+	margin: 0px auto;
+	margin-bottom: 7px;
+}
+button{
+	background-color: black;
+	color: white;
+	border-radius: 15px;
+	padding: 8px;
+	margin: 10px;
+	cursor: pointer;
+}
+button:hover{
+	background-color: white;
+	color: black;
+}
+.no{
+	background-color: black;
+	color: white;
+	margin: 0px;
+}
+.no p{
+	margin: 0px;
+
+}
+body {
+	margin: 0px;
+}
+@media(max-width:700px){
+	body{
+		/*background-color: green;*/
+	}
+	#in img{
+		float: none;
+		display: block;
+		width: 350px;
+	}
+	
+	.menu a{
+		padding: 5.5px;
+		width: 55px;
+	}
+}
